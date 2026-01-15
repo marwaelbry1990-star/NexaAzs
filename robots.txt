@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://musical-pothos-b91141.netlify.app/sitemap.xml
